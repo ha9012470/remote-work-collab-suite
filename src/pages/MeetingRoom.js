@@ -25,7 +25,8 @@ const MeetingRoom = () => {
       navigate('/');
     } else {
       setUser(currentUser);
-      createMeeting();
+      // Use roomId directly as meetingId for simplicity
+      setMeetingId(roomId);
     }
   };
 
